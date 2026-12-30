@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const DEMO_CLIP_URL = "https://www.sign-speak.com/landing/signcaption-demo.mp4";
+const DEMO_CLIP_URL = "https://www.sign-speak.com/slr_ios.mp4";
 
 type Phase = "idle" | "queued" | "working" | "done" | "error";
 type Persona = "default-female" | "default-male";
@@ -321,7 +321,7 @@ export default function Home() {
       let res: Response;
       if (useDemo) {
         if (cameraOn) stopCamera();
-        replaceClip({ url: DEMO_CLIP_URL, name: "signcaption-demo.mp4", isDemo: true });
+        replaceClip({ url: DEMO_CLIP_URL, name: "slr_ios.mp4", isDemo: true });
         setSignPhase("queued"); setSignStatus("Sending Sign-Speak's sample signing clip to IRIS 5…");
         res = await fetch("/api/translate", {
           method: "POST", headers: { "Content-Type": "application/json" },

@@ -58,7 +58,7 @@ First API sanity check (optional, before running the app):
 curl https://api.sign-speak.com/v1/sign/translations \
   -H "Authorization: Bearer $SIGN_SPEAK_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model":"iris.5.glance","input":{"url":"https://www.sign-speak.com/landing/signcaption-demo.mp4"},"response_format":"json"}'
+  -d '{"model":"iris.5.glance","input":{"url":"https://www.sign-speak.com/slr_ios.mp4"},"response_format":"json"}'
 # expect 202 + job id; then GET /v1/sign/translations/<id> until completed
 ```
 
